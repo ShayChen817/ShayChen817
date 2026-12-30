@@ -1,12 +1,17 @@
 <p>
+<a href="https://shaychen817.github.io/ShayChen/en/">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
   <img src="assets/header.svg" width="100%" alt="Shay Chen, Electronics Engineering, Leuven. SIUUUUU, number 7." />
 </picture>
+</a>
 </p>
 
 <p>
-  <a href="https://shaychen817.github.io/ShayChen/en/"><b>Personal website</b></a> &nbsp;·&nbsp;
+  <a href="https://shaychen817.github.io/ShayChen/en/"><img src="assets/website-button.svg" width="340" alt="Personal website" /></a>
+</p>
+
+<p>
   <a href="https://www.linkedin.com/in/shay-chen-a3a1592b4">LinkedIn</a> &nbsp;&nbsp;
   <img src="https://hits.sh/github.com/ShayChen817.svg?style=flat-square&label=Profile%20views&color=c8102e&labelColor=24292f" height="20" align="absmiddle" alt="Profile views" />
 </p>
