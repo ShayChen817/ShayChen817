@@ -34,9 +34,8 @@ Install any of them with `npx skills add ShayChen817/<name>`.
 
 ### Also on the pitch
 
-- [**Ask Your Data**](https://github.com/ShayChen817/HackathonNL) answers plain-language questions using a company's own governed definitions. Grand Prize and Best Technical Award, Next Level Challenge 2026, with Team 18.
-- [**Aqua Seal**](https://github.com/ShayChen817/AquaSeal) watermarks images, audio and PDFs so the owner can prove a file is theirs. Grand Prize, WAIB Summit 2025, team project.
-- [**Runbit**](https://playrunbit.pages.dev/) is an 8-bit arcade for things people make with new AI models. [Source](https://github.com/ShayChen817/runbit)
+- [**Ask Your Data**](https://github.com/ShayChen817/HackathonNL) answers plain-language questions using a company's own governed definitions. 🏆 **Grand Prize** and Best Technical Award, Next Level Challenge 2026, with Team 18.
+- [**Aqua Seal**](https://github.com/ShayChen817/AquaSeal) watermarks images, audio and PDFs so the owner can prove a file is theirs. 🏆 **Grand Prize**, WAIB Summit 2025, team project.
 
 ### Contribution history
 
