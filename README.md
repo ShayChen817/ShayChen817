@@ -34,8 +34,12 @@ Install any of them with `npx skills add ShayChen817/<name>`.
 
 ### Also on the pitch
 
+<img src="https://media.tenor.com/YP4KrHlwtsYAAAAd/cristiano-ronaldo-manchester-united-cristiano-ronaldo-celebration.gif" width="340" align="right" alt="Young Cristiano Ronaldo, Manchester United celebration" />
+
 - [**Ask Your Data**](https://github.com/ShayChen817/HackathonNL) answers plain-language questions using a company's own governed definitions. 🏆 **Grand Prize** and Best Technical Award, Next Level Challenge 2026, with Team 18.
 - [**Aqua Seal**](https://github.com/ShayChen817/AquaSeal) watermarks images, audio and PDFs so the owner can prove a file is theirs. 🏆 **Grand Prize**, WAIB Summit 2025, team project.
+
+<br clear="all" />
 
 ### Contribution history
 
@@ -43,5 +47,3 @@ Install any of them with `npx skills add ShayChen817/<name>`.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShayChen817/ShayChen817/output/github-contribution-grid-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/ShayChen817/ShayChen817/output/github-contribution-grid-snake.svg" width="100%" alt="Snake #7 chasing the contribution graph" />
 </picture>
-
-<img src="https://media.tenor.com/YP4KrHlwtsYAAAAd/cristiano-ronaldo-manchester-united-cristiano-ronaldo-celebration.gif" width="360" alt="Young Cristiano Ronaldo, Manchester United celebration" />
