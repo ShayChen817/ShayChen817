@@ -39,7 +39,7 @@ Install any of them with `npx skills add ShayChen817/<name>`.
 
 ### Also on the pitch
 
-<img src="https://media.tenor.com/YP4KrHlwtsYAAAAd/cristiano-ronaldo-manchester-united-cristiano-ronaldo-celebration.gif" width="340" align="right" alt="Young Cristiano Ronaldo, Manchester United celebration" />
+<picture><img src="https://media.tenor.com/YP4KrHlwtsYAAAAd/cristiano-ronaldo-manchester-united-cristiano-ronaldo-celebration.gif" width="42%" align="right" alt="Young Cristiano Ronaldo, Manchester United celebration" /></picture>
 
 - [**Ask Your Data**](https://github.com/ShayChen817/HackathonNL) answers plain-language questions using a company's own governed definitions. 🏆 **Grand Prize** and Best Technical Award, Next Level Challenge 2026, with Team 18.
 - [**Aqua Seal**](https://github.com/ShayChen817/AquaSeal) watermarks images, audio and PDFs so the owner can prove a file is theirs. 🏆 **Grand Prize**, WAIB Summit 2025, team project.
