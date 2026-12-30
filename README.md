@@ -44,8 +44,4 @@ Install any of them with `npx skills add ShayChen817/<name>`.
   <img src="https://raw.githubusercontent.com/ShayChen817/ShayChen817/output/github-contribution-grid-snake.svg" width="100%" alt="Snake #7 chasing the contribution graph" />
 </picture>
 
-### The celebration stays.
-
 <img src="https://media.tenor.com/YP4KrHlwtsYAAAAd/cristiano-ronaldo-manchester-united-cristiano-ronaldo-celebration.gif" width="360" alt="Young Cristiano Ronaldo, Manchester United celebration" />
-
-<sub>One more commit. One more goal.</sub>
