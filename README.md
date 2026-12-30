@@ -8,12 +8,8 @@
 </p>
 
 <p>
-  <a href="https://shaychen817.github.io/ShayChen/en/"><img src="assets/website-button.svg" width="340" alt="Personal website" /></a>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/shay-chen-a3a1592b4">LinkedIn</a> &nbsp;&nbsp;
-  <img src="https://hits.sh/github.com/ShayChen817.svg?style=flat-square&label=Profile%20views&color=c8102e&labelColor=24292f" height="20" align="absmiddle" alt="Profile views" />
+  <a href="https://shaychen817.github.io/ShayChen/en/"><img src="assets/website-button.svg" width="358" align="absmiddle" alt="Personal website" /></a>
+  <a href="https://www.linkedin.com/in/shay-chen-a3a1592b4"><img src="assets/linkedin.svg" width="22" height="22" align="absmiddle" alt="" /> <b>LinkedIn</b></a>&emsp;<img src="https://hits.sh/github.com/ShayChen817.svg?style=flat-square&label=Profile%20views&color=c8102e&labelColor=24292f" height="20" align="absmiddle" alt="Profile views" />
 </p>
 
 I study Electronics & ICT at KU Leuven and build backend and AI systems. I care about why something gets built, not only how.
